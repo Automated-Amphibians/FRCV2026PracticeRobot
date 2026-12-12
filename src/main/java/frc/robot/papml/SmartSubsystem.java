@@ -52,7 +52,7 @@ public abstract class SmartSubsystem extends SubsystemBase{
         this.mode = ControlMode.NORMAL;
         this.accuracyThreshold = accuracyThreshold;
         this.oscillationLimit = oscillationLimit;
-        initializeSmartDashboard();
+        // initializeSmartDashboard();
     }
 
     protected void initializeSearchAlgorithms(double target){
